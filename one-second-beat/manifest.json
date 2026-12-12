@@ -1,0 +1,33 @@
+{
+  "id": "/one-second-beat/",
+  "name": "1-Second Beat",
+  "short_name": "1s Beat",
+  "description": "Hear one second. Name the song. A daily music guessing game.",
+  "start_url": "/one-second-beat/",
+  "scope": "/one-second-beat/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09090D",
+  "theme_color": "#09090D",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/one-second-beat/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/one-second-beat/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/one-second-beat/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

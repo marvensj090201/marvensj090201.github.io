@@ -1,0 +1,31 @@
+{
+  "name": "City Sidequests",
+  "short_name": "Sidequests",
+  "description": "Weekend bingo and photo sidequests for a city, played with friends.",
+  "start_url": "/city-sidequests/",
+  "scope": "/city-sidequests/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0D14",
+  "theme_color": "#0B0D14",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/city-sidequests/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/city-sidequests/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/city-sidequests/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
